@@ -4183,6 +4183,14 @@
       "title": "연말의 공간",
       "status": "error",
       "error": "컨테이너 생성 실패: {'error': {'message': 'Error validating access token: Session has expired on Friday, 30-Oct-26 01:06:29 PDT. The current time is Friday, 11-Dec-26 17:29:47 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AiaJqNkqC64EAALZirDlKL0'}}"
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "am",
+      "type": "IMAGE",
+      "title": "연말의 공간",
+      "status": "error",
+      "error": "컨테이너 생성 실패: {'error': {'message': 'Error validating access token: Session has expired on Friday, 30-Oct-26 01:06:29 PDT. The current time is Friday, 11-Dec-26 18:23:41 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'A_gRvqWxQFe0OKDdCTapbj2'}}"
     }
   ]
 }
