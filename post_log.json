@@ -4271,6 +4271,14 @@
       "title": "베이커리 한 쪽",
       "status": "error",
       "error": "컨테이너 생성 실패: {'error': {'message': 'Error validating access token: Session has expired on Friday, 30-Oct-26 01:06:29 PDT. The current time is Saturday, 12-Dec-26 17:06:15 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AHZdn9P4N2Q5wwhAvC_dcBL'}}"
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "am",
+      "type": "IMAGE",
+      "title": "베이커리 한 쪽",
+      "status": "error",
+      "error": "컨테이너 생성 실패: {'error': {'message': 'Error validating access token: Session has expired on Friday, 30-Oct-26 01:06:29 PDT. The current time is Sunday, 13-Dec-26 05:24:46 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AWWVmMqXRUdHXXgm7jOL1tY'}}"
     }
   ]
 }
