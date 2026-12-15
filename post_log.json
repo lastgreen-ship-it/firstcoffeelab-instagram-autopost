@@ -4399,6 +4399,14 @@
       "title": "넓은 창가 좌석",
       "status": "error",
       "error": "컨테이너 생성 실패: {'error': {'message': 'Error validating access token: Session has expired on Friday, 30-Oct-26 01:06:29 PDT. The current time is Monday, 14-Dec-26 14:23:52 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'Aj872beN8Ba9CE8ucOFeYEr'}}"
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "am",
+      "type": "IMAGE",
+      "title": "테라스의 여유",
+      "status": "error",
+      "error": "컨테이너 생성 실패: {'error': {'message': 'Error validating access token: Session has expired on Friday, 30-Oct-26 01:06:29 PDT. The current time is Monday, 14-Dec-26 17:23:42 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AAmv617qvJFajYq9eYEIQBQ'}}"
     }
   ]
 }
