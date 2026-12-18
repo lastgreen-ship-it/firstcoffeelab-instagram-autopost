@@ -4735,6 +4735,14 @@
       "title": "어딜 찍어도 그림",
       "status": "error",
       "error": "컨테이너 생성 실패: {'error': {'message': 'Error validating access token: Session has expired on Friday, 30-Oct-26 01:06:29 PDT. The current time is Friday, 18-Dec-26 05:46:41 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AJSAMWBGZGYnEPT-IjpsM5W'}}"
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "am",
+      "type": "IMAGE",
+      "title": "어딜 찍어도 그림",
+      "status": "error",
+      "error": "컨테이너 생성 실패: {'error': {'message': 'Error validating access token: Session has expired on Friday, 30-Oct-26 01:06:29 PDT. The current time is Friday, 18-Dec-26 06:59:23 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AtUo12k2jJDW30OAOrWI8Bl'}}"
     }
   ]
 }
