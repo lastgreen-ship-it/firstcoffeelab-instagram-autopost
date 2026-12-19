@@ -4751,6 +4751,14 @@
       "title": "어딜 찍어도 그림",
       "status": "error",
       "error": "컨테이너 생성 실패: {'error': {'message': 'Error validating access token: Session has expired on Friday, 30-Oct-26 01:06:29 PDT. The current time is Friday, 18-Dec-26 07:43:25 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'APmTjePpQ6-N5m6aoBG_xtl'}}"
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "am",
+      "type": "IMAGE",
+      "title": "커피 내리는 풍경",
+      "status": "error",
+      "error": "컨테이너 생성 실패: {'error': {'message': 'Error validating access token: Session has expired on Friday, 30-Oct-26 01:06:29 PDT. The current time is Friday, 18-Dec-26 21:06:41 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'A46KMwKPCyvklsz03SRVrip'}}"
     }
   ]
 }
