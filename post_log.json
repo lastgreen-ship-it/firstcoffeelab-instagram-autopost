@@ -4855,6 +4855,14 @@
       "title": "여백이 주는 여유",
       "status": "error",
       "error": "컨테이너 생성 실패: {'error': {'message': 'Error validating access token: Session has expired on Friday, 30-Oct-26 01:06:29 PDT. The current time is Saturday, 19-Dec-26 23:59:09 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AuA29pubz3jVbMxZSaO9Ffg'}}"
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "am",
+      "type": "IMAGE",
+      "title": "여백이 주는 여유",
+      "status": "error",
+      "error": "컨테이너 생성 실패: {'error': {'message': 'Error validating access token: Session has expired on Friday, 30-Oct-26 01:06:29 PDT. The current time is Sunday, 20-Dec-26 01:17:47 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'A2RIqsfvda93H7eJlkJQT7P'}}"
     }
   ]
 }
