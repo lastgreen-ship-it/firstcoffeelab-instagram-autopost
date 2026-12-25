@@ -5239,6 +5239,14 @@
       "title": "포근한 코너",
       "status": "error",
       "error": "컨테이너 생성 실패: {'error': {'message': 'Error validating access token: Session has expired on Friday, 30-Oct-26 01:06:29 PDT. The current time is Thursday, 24-Dec-26 21:56:39 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AkUbuXP8Gf63iRNxNQcMNUj'}}"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "am",
+      "type": "IMAGE",
+      "title": "포근한 코너",
+      "status": "error",
+      "error": "컨테이너 생성 실패: {'error': {'message': 'Error validating access token: Session has expired on Friday, 30-Oct-26 01:06:29 PDT. The current time is Thursday, 24-Dec-26 23:39:07 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AY7YIPK4Nic48p3Ph7fWtp5'}}"
     }
   ]
 }
