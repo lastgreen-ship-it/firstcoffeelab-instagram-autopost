@@ -5375,6 +5375,14 @@
       "title": "차 한 잔의 시간",
       "status": "error",
       "error": "컨테이너 생성 실패: {'error': {'message': 'Error validating access token: Session has expired on Friday, 30-Oct-26 01:06:29 PDT. The current time is Saturday, 26-Dec-26 06:05:57 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AaW_GEo9xdeoz3HYP6G5-uT'}}"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "am",
+      "type": "IMAGE",
+      "title": "차 한 잔의 시간",
+      "status": "error",
+      "error": "컨테이너 생성 실패: {'error': {'message': 'Error validating access token: Session has expired on Friday, 30-Oct-26 01:06:29 PDT. The current time is Saturday, 26-Dec-26 06:53:27 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AqQbUfBg1Aq806Vfjjn1yaV'}}"
     }
   ]
 }
